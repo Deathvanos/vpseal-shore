@@ -23,6 +23,7 @@ src/                 website content (index.html, robots.txt)
 
 ## Installation
 
+🖥️ On the server (SSH session, as your sudo user):
 ```bash
 git clone https://github.com/Deathvanos/vpseal-shore /srv/website/vpseal-shore
 cd /srv/website/vpseal-shore && docker compose up -d
@@ -30,6 +31,8 @@ cd /srv/website/vpseal-shore && docker compose up -d
 The HTTPS certificate is issued automatically on the first request.
 
 ## Maintenance
+
+Commands run on the server, in `/srv/website/vpseal-shore`.
 
 | Task | How |
 |---|---|
