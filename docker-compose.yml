@@ -15,7 +15,7 @@ services:
       - "traefik.http.routers.home.tls.certresolver=le"
       - "traefik.http.services.home.loadbalancer.server.port=80"
       # Middlewares defined in /srv/vpseal/traefik
-      - "traefik.http.routers.home.middlewares=errors@docker,compress,blocked-paths,rate-limit,secure-headers,static-cache"
+      - "traefik.http.routers.home.middlewares=errors@docker,compress,blocked-paths,rate-limit,secure-headers,static-csp,static-cache"
     networks:
       - proxy
 
