@@ -12,7 +12,7 @@ Part of a self-hosted server: requires **[vpseal](https://github.com/Deathvanos/
 
 ```
 docker-compose.yml   nginx container + Traefik labels (cm-lab.online, www.cm-lab.online)
-src/                 website content (index.html, robots.txt)
+src/                 website content (index.html, main.js, fonts.css, fonts/ (OFL fonts), robots.txt)
 .github/             Dependabot (monthly nginx upgrade pull requests)
 ```
 
